@@ -64,8 +64,12 @@ For Java users, the [wolfSSL JNI](https://www.wolfssl.com/wolfSSL/Products-wolfs
 * stunnel support
 * OpenSSH support
 
+
+### Federal Information Processing Standards (FIPS) certified
+wolfSSL offers a FIPS solution. Please visit our [FIPS FAQ](https://www.wolfssl.com/wolfSSL/fips.html) for more information
+
 ### Supported Operating Systems
-Win32/64, Linux, Mac OS X, Solaris, ThreadX, VxWorks, FreeBSD, NetBSD, OpenBSD, embedded Linux, Haiku, OpenWRT, iPhone (iOS), Android, Nintendo Wii and Gamecube through DevKitPro, QNX, MontaVista, OpenCL, NonStop, TRON/ITRON/µITRON, Micrium's µC/OS, FreeRTOS, Freescale MQX, Nucleus, TinyOS, HP/UX, ARC MQX, TI-RTOS, uTasker
+Win32/64, Linux, Mac OS X, Solaris, ThreadX, VxWorks, FreeBSD, NetBSD, OpenBSD, embedded Linux, Haiku, OpenWRT, iPhone (iOS), Android, Nintendo Wii and Gamecube through DevKitPro, QNX, MontaVista, OpenCL, NonStop, TRON/ITRON/µITRON, Micrium's µC/OS, FreeRTOS/OpenRTOS, Freescale MQX, Nucleus, TinyOS, HP/UX, ARC MQX, TI-RTOS, uTasker
 
 ### Resources
 wolfSSL Website: [[https://www.wolfssl.com]] <br/>
