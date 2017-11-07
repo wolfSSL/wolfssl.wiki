@@ -1,7 +1,7 @@
 ## Sections in chapter 8:
 [8.1 - Debugging and Logging](#81-debugging-and-logging)
 
-[8.2 - Error Codes](#82-error codes)
+[8.2 - Error Codes](#82-error-codes)
 
 # 8.1 Debugging and Logging
 
