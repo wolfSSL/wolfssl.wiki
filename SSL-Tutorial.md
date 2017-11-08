@@ -10,7 +10,7 @@ Examples Used in this Tutorial
 echoclient - Figure 5.4, Page 124
 echoserver - Figure 5.12, Page 139
 
-![book cover](http://images.pearsoned-ema.com/jpeg/large/9780131411555.jpg)
+![book cover](http://img5a.flixcart.com/image/book/2/3/5/unix-network-programming-the-sockets-and-networking-api-volume-1-400x400-imadg2ftufts9hjp.jpeg)
 
 Unix Network Programming
 Volume 1, 3rd Edition
