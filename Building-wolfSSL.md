@@ -1,5 +1,5 @@
 
-From [wolfSSL User Manual - Chapter 2](https://www.wolfssl.com/docs/wolfssl-manual/ch2/)
+[wolfSSL User Manual - Chapter 2](https://www.wolfssl.com/docs/wolfssl-manual/ch2/)
 
 ## Sections in chapter 2:
 [2.1 - Getting wolfSSL Source Code](#21-getting-wolfssl-source-code)
