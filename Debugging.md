@@ -1,5 +1,5 @@
 
-https://www.wolfssl.com
+[wolfSSL User Manual - Chapter 8](https://www.wolfssl.com/docs/wolfssl-manual/ch8/)
 
 ## Sections in chapter 8:
 [8.1 - Debugging and Logging](#81-debugging-and-logging)
