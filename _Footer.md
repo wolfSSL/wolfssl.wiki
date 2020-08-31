@@ -1,1 +1,1 @@
-Copyright 2016 wolfSSL Inc.  All rights reserved.
+Copyright 2016-2020 wolfSSL Inc. All rights reserved.
